@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japanese OCR That Works Offline — No Scan Limits</title>
+<meta name="description" content="Most Japanese OCR apps meter your scans or charge monthly because they run OCR in the cloud. Here's why on-device recognition changes the economics — and which approach to pick.">
+<link rel="canonical" href="https://kanjilenscamera.app/guides/japanese-ocr-offline.html">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Japanese OCR That Works Offline — No Scan Limits">
+<meta property="og:description" content="Why most Japanese OCR apps meter scans, and how on-device recognition avoids the whole problem.">
+<meta property="og:url" content="https://kanjilenscamera.app/guides/japanese-ocr-offline.html">
+<meta property="og:image" content="https://kanjilenscamera.app/assets/screenshot-scan.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Japanese OCR That Works Offline — No Scan Limits",
+  "description": "Why most Japanese OCR apps meter scans, and how on-device recognition avoids the problem.",
+  "image": "https://kanjilenscamera.app/assets/screenshot-scan.jpg",
+  "author": { "@type": "Organization", "name": "KanjiLens" }
+}
+</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <img src="../assets/icon-180.png" alt="KanjiLens app icon">
+    <a class="name" href="../index.html">KanjiLens</a>
+    <nav>
+      <a href="../index.html#guides">Guides</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a class="cta" href="https://apps.apple.com/us/app/kanjilens-camera/id6781290386">Download</a>
+    </nav>
+  </div>
+</header>
+
+<article class="guide">
+  <div class="wrap-narrow">
+    <p class="crumbs"><a href="../index.html">KanjiLens</a> / <a href="../index.html#guides">Guides</a> / Offline Japanese OCR</p>
+    <h1>Japanese OCR that works offline — no scan limits, no daily cap</h1>
+    <p class="lede">Search for a Japanese scanning app and you'll find the same pattern over and over: a free tier capped at a few scans a day, "Plus" for $3.99/month, "Pro" for $9.99/month. Meanwhile you're standing in a bookstore in Nakano with no data plan. There's a structural reason for both problems — and a structural fix.</p>
+
+    <h2>Why scan apps charge monthly</h2>
+    <p>Most OCR apps ship your photo to a cloud API. Every scan costs the developer real money, so the pricing has to be a meter: daily caps on the free tier, subscriptions to raise the cap. It also means:</p>
+    <ul>
+      <li><b>No connection, no OCR.</b> Airplane mode, basements, rural trains, international travel without data — dead app.</li>
+      <li><b>Your photos leave your phone.</b> Whatever you scan is uploaded to someone's server.</li>
+      <li><b>Latency.</b> Round-trip to a server adds seconds to every lookup.</li>
+    </ul>
+
+    <h2>The on-device alternative</h2>
+    <p>Modern iPhones ship with a genuinely good Japanese text recognizer built into the OS (Apple's Vision framework — the same engine behind Live Text). Running recognition on the device flips every economic and practical constraint:</p>
+    <ul>
+      <li><b>A scan costs the developer nothing</b>, so nobody needs to meter you. Unlimited becomes the default.</li>
+      <li><b>Offline is total.</b> If the dictionary is bundled too, the app needs the network for exactly nothing.</li>
+      <li><b>Private by architecture.</b> The photo never leaves the phone — there's no server to trust.</li>
+    </ul>
+
+    <h2>What "fully offline" looks like in practice</h2>
+    <p><mark>KanjiLens Camera</mark> is built this way end to end:</p>
+    <ol>
+      <li><b>Recognition:</b> Apple Vision with Japanese language models, on-device, tuned for accuracy and vertical-column merging.</li>
+      <li><b>Dictionaries:</b> JMdict (words/compounds) and KANJIDIC2 (single kanji) from the EDRDG, bundled as local SQLite databases — the same data that powers most respected Japanese dictionary tools.</li>
+      <li><b>No network calls for reading.</b> Not "works offline with reduced features" — there is no online mode to fall back to. No account, no ads, no usage tracking. (Only subscription purchases touch the network: Apple checks them, and a completed purchase is recorded anonymously with RevenueCat. Nothing about what you read ever leaves the phone.)</li>
+    </ol>
+    <p>The pricing follows from the architecture: <b>with a subscription, scanning is unlimited</b>. There are no servers to pay for, so there's nothing to meter — metering exists to recover cloud costs that on-device recognition never incurs. KanjiLens gives you 3 free scans to try it, then one flat subscription ($2.99/week, or $19.99/year with a 3-day free trial; cancel anytime) that covers everything — unlimited scanning, definitions with example sentences, and the built-in flashcard system — with no tiers and no daily caps.</p>
+
+    <figure>
+      <img src="../assets/screenshot-scan.jpg" alt="KanjiLens recognizing Japanese text entirely on-device with highlighted tappable regions" style="max-width:340px">
+    </figure>
+
+    <h2>When cloud OCR still wins</h2>
+    <p>Fairness requires a caveat: heavyweight cloud engines can beat on-device recognition on very degraded input — blurry photos, extreme handwriting, low-resolution scans. If your main use case is deciphering handwritten letters, test both. For printed books, manga, menus, signs, and packaging, on-device recognition is past the "good enough" line and the offline/unlimited/private trade is decisively worth it.</p>
+
+    <div class="appbox">
+      <h3>OCR with nothing to subscribe to</h3>
+      <p>KanjiLens Camera: on-device Japanese OCR, bundled dictionaries, furigana on your photos. Free, unlimited, forever.</p>
+      <p><a class="btn-primary" href="https://apps.apple.com/us/app/kanjilens-camera/id6781290386">Download on the App&nbsp;Store</a></p>
+    </div>
+
+    <div class="related">
+      <h2>Related guides</h2>
+      <ul>
+        <li><a href="read-japanese-with-iphone-camera.html">How to read Japanese text with your iPhone camera</a></li>
+        <li><a href="read-japanese-menus-and-signs.html">How to read Japanese menus and signs</a></li>
+        <li><a href="add-furigana-to-photos.html">How to add furigana to a photo</a></li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+<footer class="site">
+  <div class="wrap legal">
+    <p><a href="../index.html">KanjiLens Camera</a> · <a href="https://apps.apple.com/us/app/kanjilens-camera/id6781290386">App Store</a> · <a href="../privacy/">Privacy</a> · Dictionary data © <a href="https://www.edrdg.org/">EDRDG</a> (CC BY-SA 4.0)</p>
+  </div>
+</footer>
+
+</body>
+</html>

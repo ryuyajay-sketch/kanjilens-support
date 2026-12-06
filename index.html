@@ -1,15 +1,317 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KanjiLens Camera Support</title><link rel="icon" href="/kanjilens-support/favicon.png"><style>body{font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:680px;margin:0 auto;padding:32px 20px 64px;color:#1d1d1f;background:#fff}
-h1{font-size:30px;line-height:1.2}h2{font-size:21px;margin-top:32px}a{color:#0066cc}nav{font-size:15px;margin-bottom:24px}nav a{margin-right:16px}
-@media(prefers-color-scheme:dark){body{background:#000;color:#f5f5f7}a{color:#4da3ff}}</style></head>
-<body><nav><a href="/kanjilens-support/">Support</a><a href="/kanjilens-support/privacy/">Privacy Policy</a></nav>
-<h1>KanjiLens Camera support</h1>
-<p>KanjiLens turns your iPhone camera into a Japanese reading companion: furigana over every kanji, tap-to-define, and built-in flashcards, all on device.</p>
-<h2>Get help</h2>
-<p>Found a bug or have a question? <a href="https://github.com/ryuyajay-sketch/kanjilens-support/issues/new">Open an issue</a> (free GitHub account required). Please include your iPhone model, iOS version, and what you were scanning.</p>
-<h2>Subscriptions</h2>
-<p>KanjiLens Pro is billed by Apple. To cancel or change your plan, open <strong>Settings › Apple Account › Subscriptions</strong> on your iPhone. To restore a purchase on a new device, tap <strong>Restore</strong> on the KanjiLens subscription screen. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-<h2>Privacy</h2>
-<p>Your photos and lookups never leave your iPhone. Read the full <a href="/kanjilens-support/privacy/">privacy policy</a>.</p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KanjiLens Camera — Scan Japanese, Learn the Kanji, Remember It Forever</title>
+<meta name="description" content="Point your iPhone camera at Japanese text: every kanji gets furigana, one tap shows the meaning with example sentences, and built-in flashcards with spaced repetition make it stick. Fully offline.">
+<link rel="canonical" href="https://kanjilenscamera.app/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KanjiLens Camera — Scan Japanese, Learn the Kanji, Remember It Forever">
+<meta property="og:description" content="Furigana on any photo, tap-to-define with example sentences, and built-in spaced-repetition flashcards. Fully offline.">
+<meta property="og:url" content="https://kanjilenscamera.app/">
+<meta property="og:image" content="https://kanjilenscamera.app/assets/screenshot-definition.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "KanjiLens Camera",
+  "operatingSystem": "iOS 17.0 or later",
+  "applicationCategory": "EducationApplication",
+  "description": "Point your iPhone camera at Japanese text, tap any kanji for its reading, meaning and example sentences, then remember it with built-in spaced-repetition flashcards. Fully offline.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to download with 3 free scans. KanjiLens Pro: $2.99/week, or $19.99/year with a 3-day free trial." },
+  "url": "https://apps.apple.com/us/app/kanjilens-camera/id6781290386",
+  "image": "https://kanjilenscamera.app/assets/icon-512.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a furigana camera app?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A furigana camera app photographs printed Japanese and overlays small kana readings (furigana) above the kanji, so you can pronounce and look up words you can't read yet. KanjiLens does this entirely on your iPhone: snap a photo, and every kanji gets its reading rendered right on the image." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does KanjiLens work offline?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Text recognition runs on-device with Apple Vision, and the dictionaries and example-sentence corpus are bundled as local databases. After install, KanjiLens makes no network calls at all — it works in airplane mode, in the subway, and anywhere in Japan without a data plan." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can it read vertical Japanese text and manga?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. KanjiLens merges vertical columns of text into single readable blocks, which makes it well suited to manga pages, book spines, and traditional vertical typesetting. Tap any character in a column to look it up." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need Anki to review flashcards?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Flashcards are built into KanjiLens: one tap turns any word you scanned into a card, spaced repetition schedules your reviews, and a daily streak keeps you consistent. There is nothing to set up and no other app to install." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which dictionaries does KanjiLens use?",
+      "acceptedAnswer": { "@type": "Answer", "text": "KanjiLens is built on JMdict for words and compounds and KANJIDIC2 for single kanji, both maintained by the EDRDG, plus more than 200,000 example sentence pairs from the Tanaka corpus and Tatoeba. Entries include readings, on'yomi and kun'yomi, English glosses, and example sentences matched to the exact reading you scanned." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does KanjiLens Camera cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "KanjiLens is free to download, and your first 3 scans are free. After that it needs a subscription: $2.99 a week, or $19.99 a year with a 3-day free trial for new subscribers. Cancel anytime in Settings. One subscription unlocks everything — unlimited scanning, definitions with examples, flashcards, streaks, and history. Anyone who bought the app back when it was paid up front keeps every feature, forever." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <img src="assets/icon-180.png" alt="KanjiLens app icon">
+    <a class="name" href="/">KanjiLens</a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#guides">Guides</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta" href="https://apps.apple.com/us/app/kanjilens-camera/id6781290386">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap grid">
+    <div>
+      <h1>Scan any Japanese page. <em>Learn every kanji on it — and remember them forever.</em></h1>
+      <p class="lede">KanjiLens turns your iPhone camera into a complete Japanese study system. Snap a book page, menu, sign, or manga panel: every kanji gets furigana, one tap shows the meaning with example sentences, and built-in flashcards with spaced repetition make sure it sticks. Fully offline.</p>
+      <div class="btn-row">
+        <a class="btn-primary" href="https://apps.apple.com/us/app/kanjilens-camera/id6781290386">Download on the App&nbsp;Store</a>
+        <a class="btn-ghost" href="#how">See how it works ↓</a>
+      </div>
+      <div class="badges">
+        <span class="badge">✓ 100% offline</span>
+        <span class="badge">✓ Unlimited scans</span>
+        <span class="badge">✓ Flashcards built in</span>
+        <span class="badge">✓ Cancel anytime</span>
+      </div>
+    </div>
+    <figure>
+      <div class="shot"><img src="assets/screenshot-definition.jpg" alt="KanjiLens definition sheet for the kanji 瓶: reading, English meaning, and example sentences with furigana"></div>
+      <figcaption class="caption">Tap a kanji on your photo: reading, meaning, and example sentences — all offline.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- SCREENSHOTS -->
+<section class="alt" id="screenshots">
+  <div class="wrap">
+    <h2 class="section">Scan it. Learn it. Remember it.</h2>
+    <p class="section-sub">The loop that takes a kanji from "no idea" to "known": read it in the wild, understand it in context, review it until it's yours.</p>
+    <div class="shots">
+      <figure>
+        <img src="assets/screenshot-scan.jpg" alt="A photographed Japanese novel page in KanjiLens with every kanji highlighted and furigana above" loading="lazy">
+        <figcaption>Every kanji highlighted and readable — furigana rendered right on your photo.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/screenshot-definition.jpg" alt="KanjiLens definition sheet showing the kanji 瓶, its reading, English meaning, and three example sentences with furigana" loading="lazy">
+        <figcaption>Tap a kanji: reading, meaning, and example sentences that use the same reading you just saw.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/screenshot-study.jpg" alt="KanjiLens flashcard review screen with a revealed card, example sentences, and Again Hard Good Easy grading buttons" loading="lazy">
+        <figcaption>One tap makes it a flashcard. Spaced repetition and a daily streak do the rest.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="wrap">
+    <h2 class="section">How it works</h2>
+    <p class="section-sub">Three steps between "I can't read this" and a kanji you'll never forget.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Scan real Japanese</h3>
+        <p>One tap captures the page — or pick a photo from your library. On-device OCR reads horizontal and vertical text, including manga columns, and puts furigana above every kanji. Nothing is uploaded, ever.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>Tap a kanji to learn it</h3>
+        <p>KanjiLens finds the word the character belongs to (even mid-compound) and shows the reading, English meaning, and example sentences matched to the exact reading on your page — with furigana over every sentence.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Remember it forever</h3>
+        <p>Press the cards button in the top right of the definition — right next to the star — and the word becomes a flashcard. Built-in spaced repetition schedules your reviews, and a daily streak keeps you honest. No other apps needed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="section">A complete study system in your camera</h2>
+    <p class="section-sub">Everything runs on your iPhone — scan as much as you want, wherever you are.</p>
+    <div class="features">
+      <div class="feature"><span class="dot">読</span><div><b>Furigana on your photos</b><span>Readings render directly on the captured image — perfect for novels, manga panels and study notes.</span></div></div>
+      <div class="feature"><span class="dot">学</span><div><b>Flashcards built in</b><span>Any word becomes a card in one tap. Spaced repetition (Again / Hard / Good / Easy) schedules reviews so you study exactly what you're about to forget.</span></div></div>
+      <div class="feature"><span class="dot">火</span><div><b>Daily streaks</b><span>Grade one card and the day counts. The home screen leads with your streak, because showing up is most of the battle.</span></div></div>
+      <div class="feature"><span class="dot">例</span><div><b>Example sentences everywhere</b><span>200,000+ human-translated sentence pairs, matched to the exact reading you scanned — 醸す never shows you a 醸造 sentence.</span></div></div>
+      <div class="feature"><span class="dot">辞</span><div><b>Offline dictionaries</b><span>JMdict + KANJIDIC2 (EDRDG) plus the Tanaka/Tatoeba example corpus, bundled locally. No account, no ads, no network calls.</span></div></div>
+      <div class="feature"><span class="dot">縦</span><div><b>Vertical text &amp; manga</b><span>Vertical columns are merged into single tappable blocks — traditional typesetting just works.</span></div></div>
+      <div class="feature"><span class="dot">写</span><div><b>Scan from your library</b><span>Photos you already took — screenshots, pages a friend sent — run through the same pipeline as the camera.</span></div></div>
+      <div class="feature"><span class="dot">履</span><div><b>Scan history</b><span>Every word you look up is saved and starrable, so the kanji you keep meeting are one tap away.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="wrap">
+    <h2 class="section">One subscription. Everything included.</h2>
+    <p class="section-sub">No feature tiers, no daily caps, no per-scan metering. Your first 3 scans are free, so you can try it on your own pages before you pick a plan.</p>
+    <div class="features">
+      <div class="feature"><span class="dot">年</span><div><b>Yearly — $19.99</b><span>Everything: unlimited scanning, furigana, definitions with examples, flashcards, streaks, history. Starts with a 3-day free trial for new subscribers, and costs 87% less than paying weekly. Cancel anytime.</span></div></div>
+      <div class="feature"><span class="dot">週</span><div><b>Weekly — $2.99</b><span>The same everything, billed weekly. Cancel anytime.</span></div></div>
+    </div>
+    <p class="section-sub">Bought KanjiLens back when it cost $4.99 up front? You keep every feature, free, forever — nothing to restore, nothing to pay.</p>
+  </div>
+</section>
+
+<!-- GUIDES -->
+<section id="guides">
+  <div class="wrap">
+    <h2 class="section">Guides</h2>
+    <p class="section-sub">Practical answers for reading Japanese in the wild — with or without the app.</p>
+    <div class="cards">
+      <a class="card" href="guides/read-japanese-with-iphone-camera.html">
+        <h3>How to read Japanese text with your iPhone camera</h3>
+        <p>Every way to turn printed Japanese into readings and meanings using just your phone, compared.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="card" href="guides/add-furigana-to-photos.html">
+        <h3>How to add furigana to a photo</h3>
+        <p>Put kana readings above the kanji in any image — manga pages, worksheets, signs — in seconds.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="card" href="guides/look-up-kanji-you-cant-type.html">
+        <h3>How to look up a kanji you can't type</h3>
+        <p>Radical search, handwriting input, and the camera method — ranked by speed and frustration.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="card" href="guides/kanji-lookup-while-reading-manga.html">
+        <h3>How to look up kanji while reading manga</h3>
+        <p>Vertical text, stylized fonts, no furigana in seinen manga — here's the workflow that keeps you reading.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="card" href="guides/japanese-ocr-offline.html">
+        <h3>Japanese OCR that works offline (no scan limits)</h3>
+        <p>Why most Japanese OCR apps meter your scans, and how on-device recognition avoids the whole problem.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="card" href="guides/japanese-photo-to-anki.html">
+        <h3>How to make flashcards from Japanese books and photos</h3>
+        <p>From printed page to reviewed flashcard with the least friction — no transcribing, no other apps.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="card" href="guides/read-japanese-menus-and-signs.html">
+        <h3>How to read Japanese menus and signs</h3>
+        <p>A traveler's guide to menus, station signs, and labels — including when translation apps get it wrong.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="card" href="guides/search-japanese-word-by-reading.html">
+        <h3>How to look up a Japanese word by its pronunciation</h3>
+        <p>You heard "kissaten" but can't write it. Finding words from romaji or kana, fast.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt" id="faq">
+  <div class="wrap">
+    <h2 class="section">Frequently asked questions</h2>
+    <p class="section-sub">Quick answers — each links to a deeper guide.</p>
+    <div class="faq">
+      <details>
+        <summary>What is a furigana camera app?</summary>
+        <p>It's an app that photographs printed Japanese and overlays small kana readings (furigana) above the kanji, so you can pronounce and look up words you can't read yet. KanjiLens does this entirely on your iPhone — snap a photo and every kanji gets its reading rendered on the image. <a href="guides/add-furigana-to-photos.html">Learn more →</a></p>
+      </details>
+      <details>
+        <summary>Does KanjiLens work offline?</summary>
+        <p>Yes — completely. OCR runs on-device with Apple Vision, and the dictionaries and example-sentence corpus are bundled locally, so KanjiLens makes zero network calls after install. Airplane mode, subway, rural Japan without a data plan: all fine. <a href="guides/japanese-ocr-offline.html">Learn more →</a></p>
+      </details>
+      <details>
+        <summary>Can it read vertical Japanese text and manga?</summary>
+        <p>Yes. Vertical columns are merged into single readable blocks, which is exactly what manga pages and traditional typesetting need. Tap any character in a column to look it up. <a href="guides/kanji-lookup-while-reading-manga.html">Learn more →</a></p>
+      </details>
+      <details>
+        <summary>Do I need Anki to review flashcards?</summary>
+        <p>No. Flashcards are built in: press the cards button next to the star at the top of any definition, and the word becomes a card. Spaced repetition schedules your reviews, every card carries example sentences with furigana, and a daily streak keeps you consistent. Nothing to install, nothing to configure. <a href="guides/japanese-photo-to-anki.html">Learn more →</a></p>
+      </details>
+      <details>
+        <summary>Which dictionaries does KanjiLens use?</summary>
+        <p>JMdict for words and compounds, KANJIDIC2 for single kanji — both from the EDRDG — plus 200,000+ example sentence pairs from the Tanaka corpus and Tatoeba. Examples are matched to the exact reading you scanned, not just the kanji. <a href="guides/look-up-kanji-you-cant-type.html">Learn more →</a></p>
+      </details>
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>KanjiLens is free to download, and your first 3 scans are free. After that it needs a subscription: $2.99 a week, or $19.99 a year with a 3-day free trial for new subscribers. Cancel anytime in Settings. One subscription unlocks everything — there are no tiers, no daily caps, and no per-scan metering. Bought the app back when it was $4.99 up front? You keep everything, forever. <a href="guides/japanese-ocr-offline.html">Learn more →</a></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <h2>Stop skipping the kanji you can't read.</h2>
+  <p>KanjiLens turns every menu, sign, and manga panel into a lesson — and every lesson into a flashcard you'll actually review. Offline, unlimited, yours.</p>
+  <a class="btn-primary" href="https://apps.apple.com/us/app/kanjilens-camera/id6781290386">Download on the App&nbsp;Store</a>
+</div>
+
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <h4>KanjiLens Camera</h4>
+      <p>Scan Japanese. Learn the kanji. Remember it forever.<br>iOS 17+ · fully offline · 3 free scans to try it.</p>
+    </div>
+    <div>
+      <h4>Guides</h4>
+      <ul>
+        <li><a href="guides/read-japanese-with-iphone-camera.html">Read Japanese with your iPhone camera</a></li>
+        <li><a href="guides/add-furigana-to-photos.html">Add furigana to a photo</a></li>
+        <li><a href="guides/look-up-kanji-you-cant-type.html">Look up a kanji you can't type</a></li>
+        <li><a href="guides/kanji-lookup-while-reading-manga.html">Kanji lookup while reading manga</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>&nbsp;</h4>
+      <ul>
+        <li><a href="guides/japanese-ocr-offline.html">Offline Japanese OCR</a></li>
+        <li><a href="guides/japanese-photo-to-anki.html">Flashcards from Japanese photos</a></li>
+        <li><a href="guides/read-japanese-menus-and-signs.html">Read Japanese menus and signs</a></li>
+        <li><a href="guides/search-japanese-word-by-reading.html">Search a word by its reading</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>App</h4>
+      <ul>
+        <li><a href="https://apps.apple.com/us/app/kanjilens-camera/id6781290386">Download on the App Store</a></li>
+        <li><a href="privacy/">Privacy policy</a></li>
+        <li><a href="support/">Support</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
